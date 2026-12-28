@@ -4,6 +4,8 @@ A real-time American Sign Language (ASL) alphabet recognition application that u
 
 The application uses MediaPipe to detect hand landmarks and a personalized Random Forest classifier to recognize ASL letters. Recognized letters are displayed on the screen and spoken aloud using offline text-to-speech.
 
+Video Demo Link: https://youtu.be/2kV7zHfl3q8 
+
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand_Tracking-00897B?style=flat-square)
